@@ -10,4 +10,3 @@ Welcome to the EarthChina wiki!
 - [[项目进展总览]]
 - [[任务看板]]
 - [[会议记录]]
-- [[规范与约定]]
